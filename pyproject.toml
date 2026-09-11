@@ -1,0 +1,8 @@
+[project]
+name = "my-factory"
+version = "0.0.1"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
